@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>리퀴드 글래스</title>
+    <link rel="stylesheet" href="./index.css" />
+    <script defer src="./index.js"></script>
+  </head>
+  <body>
+    <main class="scene">
+      <div class="orbit" aria-hidden="true"></div>
+      <canvas class="optics" aria-hidden="true"></canvas>
+      <section class="glass" aria-labelledby="glass-title">
+        <span class="glass-mark" aria-hidden="true"></span>
+        <h1 id="glass-title">Liquid<br />Glass</h1>
+        <p>두 빛을 끌어 서로 가까이 놓아보세요.</p>
+        <button class="theme-button" type="button" aria-pressed="false">
+          <span class="theme-dot" aria-hidden="true"></span>
+          따뜻한 색조
+        </button>
+        <div class="droplet-field" role="group" aria-label="반사광">
+          <button class="droplet" type="button" aria-label="첫 번째 반사광" aria-describedby="droplet-help"></button>
+          <button class="droplet" type="button" aria-label="두 번째 반사광" aria-describedby="droplet-help"></button>
+        </div>
+        <span id="droplet-help" hidden>방향키로 반사광을 움직일 수 있습니다.</span>
+      </section>
+    </main>
+  </body>
+</html>
